@@ -1,0 +1,6 @@
+{
+  "name": "Rahul Khata Book",
+  "description": "Bilingual Hindi and English digital ledger (Khata Book) with ₹ tracking, WhatsApp reminders, PDF and Excel reports, PIN and biometric lock, offline PWA, and Kotlin Jetpack Compose source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
